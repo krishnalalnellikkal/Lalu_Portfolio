@@ -36,11 +36,11 @@ M.Com Final Year Project
   <tbody>
     <tr>
       <td>📧</td>
-      <td><a href="mailto:boniboban@gmail.com">boniboban@gmail.com</a></td>
+      <td><a href="mailto:krishnalalnelikkal@gmail.com">krishnalalnelikkal@gmail.com</a></td>
     </tr>
     <tr>
       <td>📞</td>
-      <td>(+91) 828-985-4724</td>
+      <td>(+91) 9048376114 </td>
     </tr>
     <tr>
       <td>📍</td>
@@ -52,7 +52,7 @@ M.Com Final Year Project
     </tr>
     <tr>
       <td>🌐</td>
-      <td><a href="https://www.linkedin.com/in/boniboban">Let’s connect on LinkedIn</a></td>
+      <td><a href="https://www.linkedin.com/in/krishnalalnellikkal2003">Let’s connect on LinkedIn</a></td>
     </tr>
   </tbody>
 </table>
